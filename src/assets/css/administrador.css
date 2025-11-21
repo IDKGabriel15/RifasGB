@@ -1,0 +1,47 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(to bottom, rgba(50, 142, 110, 1) 0%, rgba(103, 174, 110, 1) 50%, rgb(154, 212, 133) 100%);
+  color: black;
+  margin: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column; /* Coloca los elementos en columna: botón arriba, tablas abajo */
+}
+
+.container-fluid {
+  flex: 1; /* Ocupa el resto del espacio disponible debajo del botón */
+  padding: 20px; /* Espaciado para el contenido */
+  overflow-y: auto; /* Permitir desplazamiento si es necesario */
+}
+
+.boton-admin {
+  width: 100%;
+  padding: 10px;
+  text-align: right; /* Asegura que el botón esté alineado a la derecha */
+}
+
+.boton-admin button {
+  background-color: #6A0DAD;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 50px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.boton-admin button:hover {
+  transform: scale(1.05); /* Efecto de agrandar al hacer hover */
+  background-color: rgba(103, 174, 110, 1);
+}
+
+

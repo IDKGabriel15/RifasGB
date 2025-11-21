@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/js/lib/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets\js\lib\bootstrap-5.0.2-dist\bootstrap-icons-1.11.3\font\bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/estilos.css">
+    <link rel="stylesheet" href="assets/css/tabulador.css">
+    <!-- Tabulator CSS -->
+    <link href="https://unpkg.com/tabulator-tables@6.2.1/dist/css/tabulator.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+
+    <title>Rifa GB</title>
+</head>
+
+<body data-sold-out="true">
+
+
+    <header>
+        <h1 id="titulo-principal">Bienvenido a Rifas GB</h1>
+        <p id="titulo-secundario">¡Participa y gana hasta $5000 pesos!</p>
+        <a href="#sec_tablero" class="btn btn-light mt-3" id="boton-titulo">Participar</a>
+    </header>
+
+    <!--Whastapp buttton-->
+    <div class="whatsapp-button">
+        <div class="contact-label greenColor">Contáctanos</div>
+        <a href="https://wa.link/8u7qta" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                fill="#000000">
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                <g id="SVGRepo_iconCarrier">
+                    <defs>
+                        <path id="a"
+                            d="M1023.941 765.153c0 5.606-.171 17.766-.508 27.159-.824 22.982-2.646 52.639-5.401 66.151-4.141 20.306-10.392 39.472-18.542 55.425-9.643 18.871-21.943 35.775-36.559 50.364-14.584 14.56-31.472 26.812-50.315 36.416-16.036 8.172-35.322 14.426-55.744 18.549-13.378 2.701-42.812 4.488-65.648 5.3-9.402.336-21.564.505-27.15.505l-504.226-.081c-5.607 0-17.765-.172-27.158-.509-22.983-.824-52.639-2.646-66.152-5.4-20.306-4.142-39.473-10.392-55.425-18.542-18.872-9.644-35.775-21.944-50.364-36.56-14.56-14.584-26.812-31.471-36.415-50.314-8.174-16.037-14.428-35.323-18.551-55.744-2.7-13.378-4.487-42.812-5.3-65.649-.334-9.401-.503-21.563-.503-27.148l.08-504.228c0-5.607.171-17.766.508-27.159.825-22.983 2.646-52.639 5.401-66.151 4.141-20.306 10.391-39.473 18.542-55.426C34.154 93.24 46.455 76.336 61.07 61.747c14.584-14.559 31.472-26.812 50.315-36.416 16.037-8.172 35.324-14.426 55.745-18.549 13.377-2.701 42.812-4.488 65.648-5.3 9.402-.335 21.565-.504 27.149-.504l504.227.081c5.608 0 17.766.171 27.159.508 22.983.825 52.638 2.646 66.152 5.401 20.305 4.141 39.472 10.391 55.425 18.542 18.871 9.643 35.774 21.944 50.363 36.559 14.559 14.584 26.812 31.471 36.415 50.315 8.174 16.037 14.428 35.323 18.551 55.744 2.7 13.378 4.486 42.812 5.3 65.649.335 9.402.504 21.564.504 27.15l-.082 504.226z">
+                        </path>
+                    </defs>
+                    <linearGradient id="b" gradientUnits="userSpaceOnUse" x1="512.001" y1=".978" x2="512.001"
+                        y2="1025.023">
+                        <stop offset="0" stop-color="#61fd7d"></stop>
+                        <stop offset="1" stop-color="#2bb826"></stop>
+                    </linearGradient>
+                    <use xlink:href="#a" overflow="visible" fill="url(#b)"></use>
+                    <g>
+                        <path fill="#FFF"
+                            d="M783.302 243.246c-69.329-69.387-161.529-107.619-259.763-107.658-202.402 0-367.133 164.668-367.214 367.072-.026 64.699 16.883 127.854 49.017 183.522l-52.096 190.229 194.665-51.047c53.636 29.244 114.022 44.656 175.482 44.682h.151c202.382 0 367.128-164.688 367.21-367.094.039-98.087-38.121-190.319-107.452-259.706zM523.544 808.047h-.125c-54.767-.021-108.483-14.729-155.344-42.529l-11.146-6.612-115.517 30.293 30.834-112.592-7.259-11.544c-30.552-48.579-46.688-104.729-46.664-162.379.066-168.229 136.985-305.096 305.339-305.096 81.521.031 158.154 31.811 215.779 89.482s89.342 134.332 89.312 215.859c-.066 168.243-136.984 305.118-305.209 305.118zm167.415-228.515c-9.177-4.591-54.286-26.782-62.697-29.843-8.41-3.062-14.526-4.592-20.645 4.592-6.115 9.182-23.699 29.843-29.053 35.964-5.352 6.122-10.704 6.888-19.879 2.296-9.176-4.591-38.74-14.277-73.786-45.526-27.275-24.319-45.691-54.359-51.043-63.543-5.352-9.183-.569-14.146 4.024-18.72 4.127-4.109 9.175-10.713 13.763-16.069 4.587-5.355 6.117-9.183 9.175-15.304 3.059-6.122 1.529-11.479-.765-16.07-2.293-4.591-20.644-49.739-28.29-68.104-7.447-17.886-15.013-15.466-20.645-15.747-5.346-.266-11.469-.322-17.585-.322s-16.057 2.295-24.467 11.478-32.113 31.374-32.113 76.521c0 45.147 32.877 88.764 37.465 94.885 4.588 6.122 64.699 98.771 156.741 138.502 21.892 9.45 38.982 15.094 52.308 19.322 21.98 6.979 41.982 5.995 57.793 3.634 17.628-2.633 54.284-22.189 61.932-43.615 7.646-21.427 7.646-39.791 5.352-43.617-2.294-3.826-8.41-6.122-17.585-10.714z">
+                        </path>
+                    </g>
+                </g>
+            </svg>
+        </a>
+    </div>
+    <!-- YouTube button -->
+    <div class="youtube-button">
+        <div class="contact-label redColor">Síguenos</div>
+        <a href="https://www.youtube.com/channel/UChfJNXiisFV_6YvODa11owg" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 48 48">
+                <path fill="#FF3D00"
+                    d="M43.2,33.9c-0.4,2.1-2.1,3.7-4.2,4c-3.3,0.5-8.8,1.1-15,1.1c-6.1,0-11.6-0.6-15-1.1c-2.1-0.3-3.8-1.9-4.2-4C4.4,31.6,4,28.2,4,24c0-4.2,0.4-7.6,0.8-9.9c0.4-2.1,2.1-3.7,4.2-4C12.3,9.6,17.8,9,24,9c6.2,0,11.6,0.6,15,1.1c2.1,0.3,3.8,1.9,4.2,4c0.4,2.3,0.9,5.7,0.9,9.9C44,28.2,43.6,31.6,43.2,33.9z">
+                </path>
+                <path fill="#FFF" d="M20 31L20 17 32 24z"></path>
+            </svg>
+        </a>
+    </div>
+
+
+
+
+
+
+
+    <!-- video container -->
+    <section class="section" style="display: block;">
+
+        <div class="container"
+            style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; height: auto;">
+
+            <div class="video-container" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                <!-- Video de YouTube en vivo -->
+                <iframe src="https://www.youtube.com/embed/HlK0FXVmB4I?si=BobaS7mWz-AS0TH-" title="YouTube video player"
+                    frameborder="0" style="width: 100%; height: 100%; border: 0;"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="section">
+        <div class="container">
+            <h1 class="text-center"><b>¿Por qué elegirnos?🤔</b></h1>
+            <div class="container py-5">
+                <div class="row g-4 justify-content-center">
+
+                    <!-- Card 1 -->
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-4 text-center p-4">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold mb-2" style="color: #328E6E;">Rifas seguras</h5>
+                                <p class="card-text text-muted">
+                                    Transparencia total en cada sorteo.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-4 text-center p-4">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold mb-2" style="color: #328E6E;">Seguimiento en línea</h5>
+                                <p class="card-text text-muted">
+                                    Consulta la información de la rifa.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-md-4">
+                        <div class="card border-0 rounded-4 text-center p-4">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold mb-2" style="color: #328E6E;">Premios reales</h5>
+                                <p class="card-text text-muted">
+                                    Entregamos lo prometido. ¡Y rápido!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seguimiento con Tabulator -->
+    <section class="section bg-light" id="seguimiento" style="display: none;">
+        <div class="container">
+            <h2 class="text-center">Seguimiento de Rifas</h2>
+            <div id="tabla-rifas"></div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Descripción de Rifa -->
+    <section class="section bg-light" id="Descripcion">
+        <div class="container">
+            <h1 class="text-center">¡Atención a todos los amantes de la suerte y las emociones fuertes! 🎉✨</h1>
+            <div class="row">
+                <p class="text-center">¿Listo para convertir tus sueños en realidad? ¡Participa en nuestra RIFA
+                    ESPECTACULAR y lleva tus posibilidades al siguiente nivel! 🌟</p>
+                <div class="col-md-4"><br>
+                    <h5><b>🎯Premios:</b></h5>
+                    <ul>
+                        <li><b>🏆 1er Lugar:</b> ¡Un increíble premio de <b>$5,000 pesos!</b> 💸</li>
+                        <li><b>🥈 2do Lugar:</b> Se lleva <b>$1,000 pesos</b> como recompensa. 🎉</li>
+                        <li><b>🥉 3er Lugar:</b> Gana <b>$500 pesos</b> para disfrutar como quiera. 🎁</li>
+                    </ul>
+                </div>
+                <div class="col-md-4 box"><br>
+                    <h5><b>🎟️Cómo participar:</b></h5>
+                    ¡Adquiere tu boleto ya! Entre más boletos tengas, más oportunidades tienes de ganar.
+                    <br><br>
+                    <ul>
+                        <li><b>Precio por boleto:</b> $80 pesos.</li>
+                    </ul>
+                </div>
+                <div class="col-md-4"><br>
+                    <h5><b>⏳ Fecha del sorteo:</b></h5>
+                    <ul>
+                        <li><b>18 de mayo:</b> 4 p.m. (Culiacán, Sin)</li>
+                    </ul>
+                    <b>¡No te lo pierdas!</b> Mantente atento, que pronto anunciaremos al gran ganador. ¡La suerte está
+                    en tus manos! 🍀
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Dinamica-->
+    <section class="section">
+        <div class="container">
+            <div>
+                <h1 class="text-center pb-3" style>Y... ¿Cómo es la dinámica?</h1>
+                <p>
+                    En esta dinámica única, no solo tendrás la oportunidad de ganar increíbles premios, sino también
+                    disfrutar de un evento lleno de adrenalina y transparencia. El día del sorteo, realizaremos una
+                    transmisión en vivo donde, a través de una ruleta digital,
+                    seleccionaremos a los afortunados ganadores.
+                </p>
+                <h6 class="text-center">
+                    <i class="bi bi-caret-right-fill"></i>
+                    <b>Podrás ver la transmisión en Youtube o por esta misma página el día
+                        del sorteo</b>
+                    <i class="bi bi-caret-left-fill"></i>
+                </h6>
+                <p>
+                <h5><b>🌟 ¿Cómo funciona?</b></h5>
+                <ol class="list-group list-group-numbered bold-numbers">
+                    <li>Cada número de boleto se ingresará en una ruleta digital en línea.</li>
+                    <li>Giraremos la ruleta cinco veces; el quinto número seleccionado será el <b>primer ganador.</b>
+                    </li>
+                    <li>Repetiremos este proceso hasta encontrar a nuestros <b>3 ganadores.</b></li>
+                </ol>
+                <br>
+                <b>Nota:</b> Los ganadores tienen 72 horas para reclamar su premio. En caso de no reclamarlo, el número
+                se volverá a sortear.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!--Tablero rifa activa-->
+    <section class="section" id="sec_tablero">
+        <h1 class="text-center">Tablero de Rifa</h1>
+        <p>Participa y sé uno de los <b>3 Ganadores!</b></p>
+        <div class="estado-buttons">
+            <button class="estado vendido active">Vendido</button>
+            <button class="estado disponible">Disponible</button>
+        </div>
+    
+        <div id="tablero" class="tablero-grid mx-auto"></div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section bg-light">
+        <div class="container text-center">
+            <h1>Contáctanos</h1>
+            <p style="font-size: 25px;">
+                ¿Te interesa adquirir un boleto? Manda mensaje por <span style="color: #128c7e;">WhastApp</span> al
+                número:
+                <br><b>6647688630<b>
+            </p>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="text-center bg-dark text-white py-3">
+        &copy; 2025 Rifas GB. Todos los derechos reservados.
+    </footer>
+
+
+
+
+    <!-- Tabulator JS -->
+    <script src="https://unpkg.com/tabulator-tables@6.2.1/dist/js/tabulator.min.js"></script>
+    <script src="assets/js/controllers/tabuladorMain.js"></script>
+    <script src="assets/js/controllers/main.js"></script>
+    <script src="assets/js/lib/bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <!-- SweetAlert2 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+     <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Detectamos si están vendidos
+            const soldOut = document.body.getAttribute('data-sold-out') === 'true';
+            if (!soldOut) return;
+
+            // 1) Disparar confetti
+            const duration = 5 * 1000; // 5 segundos
+            const animationEnd = Date.now() + duration;
+            const defaults = {
+                startVelocity: 30,
+                spread: 360,
+                ticks: 60,
+                zIndex: 9999
+            };
+
+            function randomInRange(min, max) {
+                return Math.random() * (max - min) + min;
+            }
+
+            const interval = setInterval(() => {
+                const timeLeft = animationEnd - Date.now();
+
+                if (timeLeft <= 0) {
+                    clearInterval(interval);
+                    return;
+                }
+
+                const particleCount = 50 * (timeLeft / duration);
+                // Direcciones aleatorias
+                confetti(Object.assign({}, defaults, {
+                    particleCount,
+                    origin: { x: randomInRange(0, 1), y: Math.random() - 0.2 }
+                }));
+            }, 250);
+
+            // 2) Mostrar SweetAlert2
+            Swal.fire({
+                title: '¡Venta completada!',
+                text: 'Todos los boletos se vendieron. ¡Gracias por participar y mucha suerte!',
+                icon: 'success',
+                confirmButtonText: 'Aceptar',
+                background: '#fff url(https://rifas-gb.com/assets/images/confetti-bg.png)', // opcional: un fondo decorativo
+                backdrop: `
+          rgba(0,123,255,0.4)
+          center top
+          no-repeat
+        `
+            });
+        });
+    </script>
+</body>
+
+</html>

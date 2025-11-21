@@ -1,0 +1,117 @@
+/* --- General --- */
+body {
+    min-height: 100vh; /* cambia height: 100% por min-height */
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, rgba(50, 142, 110, 1) 0%, rgba(103, 174, 110, 1) 50%, rgb(154, 212, 133) 100%);
+    background-repeat: no-repeat;
+    background-size: cover; /* añade esto */
+    color: #212529;
+    overflow-x: hidden;
+}
+
+.container {
+    margin-top: 80px;
+    margin-bottom: 50px;
+}
+
+/* --- Cards --- */
+.card {
+    border: none;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.card-header {
+    font-weight: bold;
+}
+
+/* --- Formulario --- */
+#submitMisBoletosVendidos input[type="date"] {
+    padding: 10px;
+    border: 1px solid rgba(103, 174, 110, 1);
+    border-radius: 5px;
+}
+
+#submitMisBoletosVendidos button {
+    padding: 10px;
+    background-color: rgba(50, 142, 110, 1);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#submitMisBoletosVendidos button:hover {
+    background-color: rgba(103, 174, 110, 1);
+}
+
+/* --- Tabla de boletos vendidos --- */
+#misBoletosVendidos {
+    margin-top: 20px;
+}
+
+#misBoletosVendidos .table {
+    margin-bottom: 0;
+}
+
+#misBoletosVendidos th, #misBoletosVendidos td {
+    padding: 12px 15px;
+    vertical-align: middle;
+}
+
+#misBoletosVendidos th {
+    background-color: #d1e7dd; /* Un verde claro bonito */
+    color: #212529;
+    font-weight: bold;
+    text-align: center;
+}
+
+#misBoletosVendidos td {
+    text-align: center;
+}
+
+/* Mensaje "No se encontraron registros" */
+#misBoletosVendidos tbody tr td[colspan="6"] {
+    font-style: italic;
+    color: #6c757d;
+    text-align: center;
+    padding: 20px;
+}
+
+/* --- Responsive pequeños ajustes --- */
+@media (max-width: 768px) {
+    #submitMisBoletosVendidos .col-md-4,
+    #submitMisBoletosVendidos .col-md-2 {
+        width: 100%;
+    }
+}
+
+/*boton para regresar a vendedor.php */
+.boton-admin {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.boton-admin button {
+    background-color: #6a0dad;
+    /* #003366; */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-admin button:hover {
+    transform: scale(1.05);
+    /* Efecto de agrandar al hacer hover */
+}

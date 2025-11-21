@@ -1,0 +1,328 @@
+html,
+body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    /* Evita movimientos inesperados */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient( to bottom, rgba(50, 142, 110, 1) 0%, rgba(103, 174, 110, 1) 50%, rgb(154, 212, 133) 100%);
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.container-wrapper {
+    max-height: 90vh;
+    /* Limita el contenedor para evitar cortes */
+    width: 100%;
+    overflow-y: auto;
+    /* Desplazamiento interno */
+    box-sizing: border-box;
+    padding: 20px;
+    /* Espaciado interno */
+    display: flex;
+    flex-direction: column;
+    /* Permite que los hijos se organicen verticalmente */
+    align-items: center;
+    /* Centra horizontalmente */
+}
+
+.option-container,
+.crearVendedor-container,
+.crear-container,
+.comprar-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.option-container h1,
+.crearVendedor-container h1,
+.crear-container h1,
+.comprar-container h1 {
+    color: rgba(50, 142, 110, 1);
+    margin-bottom: 20px;
+}
+
+.subtext {
+    font-size: medium;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-button {
+    padding: 10px;
+    background-color: rgba(50, 142, 110, 1);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: large;
+}
+
+.option-button:hover {
+    background-color: rgba(103, 174, 110, 1);
+}
+
+
+/* Ocultar inicialmente los formularios */
+
+.crear-container,
+.crearVendedor-container,
+.comprar-container,
+.confirmarCompra-container {
+    display: none;
+    position: relative;
+    /* Asegura que el botón se posicione respecto al contenedor */
+    padding: 20px;
+    background-color: #f8f9fa;
+    /* Fondo claro opcional */
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    /* Sombra opcional */
+}
+
+.cerrar-boton {
+    position: absolute;
+    /* Permite que se ubique en la esquina superior derecha */
+    top: 10px;
+    /* Espaciado desde la parte superior */
+    right: 10px;
+    /* Espaciado desde la derecha */
+    background: none;
+    /* Fondo transparente */
+    border: none;
+    /* Sin borde */
+    font-size: 24px;
+    /* Tamaño del icono */
+    color: #000;
+    /* Negro para el icono */
+    cursor: pointer;
+    /* Cambia el cursor al pasar sobre el botón */
+}
+
+.header {
+    display: flex;
+    /* Organiza los elementos en fila */
+    justify-content: space-between;
+    /* Alinea los elementos a los extremos */
+    align-items: center;
+    /* Centra verticalmente el botón con el título */
+    margin-bottom: 20px;
+    /* Espacio opcional debajo del encabezado */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    /*font-weight: bold;*/
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+#admin,
+#prueba,
+#prueba.option {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(103, 174, 110, 1);
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: rgba(50, 142, 110, 1);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover:not(.cerrar-boton) {
+    background-color: rgba(103, 174, 110, 1);
+}
+
+#cliente_info,
+#boletos_a_comprar {
+    text-align: justify;
+    margin-top: 0;
+    padding-left: 0;
+    display: none;
+}
+
+div#cliente_info ul li {
+    padding-bottom: 1em;
+}
+
+.checkbox-container {
+    text-align: justify;
+}
+
+.boton-admin {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.boton-admin button {
+    background-color: #6a0dad;
+    /* #003366; */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-admin button:hover {
+    transform: scale(1.05);
+    /* Efecto de agrandar al hacer hover */
+}
+
+i {
+    padding: 0.5em;
+    font-size: x-large;
+}
+
+.logout-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #c0392b;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+    background-color: #e74c3c;
+}
+
+
+/*Estilos para cargar telefonos*/
+
+.sugerencias-container {
+    position: relative;
+    top: 100%;
+    /* Se coloca justo debajo del input */
+    left: 0;
+    background: #fff;
+    border: 1px solid rgba(103, 174, 110, 1);
+    border-radius: 5px;
+    max-height: 150px;
+    overflow-y: auto;
+    width: 100%;
+    /* Igual al ancho del input */
+    display: none;
+    /* Oculto por defecto */
+    /*z-index: 1000;*/
+}
+
+.sugerencias-container li {
+    padding: 8px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.sugerencias-container li:hover {
+    background: #f0f0f0;
+}
+
+.input-container {
+    position: relative;
+    width: 100%;
+}
+
+#telefonoCompra {
+    margin-bottom: 5px;
+}
+
+.boton-admin {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+
+/* Tablero de rifa */
+
+
+/* Estilo para el contenedor del tablero */
+
+#tablero {
+    margin: 0 auto;
+    width: 100%;
+    /* El tablero ocupará el 90% del ancho de la pantalla */
+    /*max-width: 800px;*/
+    /* Máximo ancho en pantallas grandes */
+    height: 90vw;
+    /* Alto proporcional al ancho del viewport */
+    max-height: 300px;
+    /* Máximo alto en pantallas grandes */
+    overflow: auto;
+    /* Permite el scroll */
+    padding: 2%;
+}
+
+
+/* Personalización de la barra de desplazamiento */
+
+#tablero::-webkit-scrollbar {
+    width: 10px;
+    /* Ancho de la barra de desplazamiento */
+    height: 10px;
+    /* Alto de la barra de desplazamiento (en caso horizontal) */
+}
+
+#tablero::-webkit-scrollbar-track {
+    background: #e6e6e6;
+    /* Color del fondo de la barra */
+    border-radius: 10px;
+    /* Esquinas redondeadas */
+}
+
+#tablero::-webkit-scrollbar-thumb {
+    background: #328e6e;
+    /* Color de la parte deslizable */
+    border-radius: 10px;
+    /* Bordes redondeados */
+    border: 2px solid #e6e6e6;
+    /* Añade un borde alrededor del "thumb" */
+}
+
+#tablero::-webkit-scrollbar-thumb:hover {
+    background: #2e7d32;
+    /* Color cuando se pasa el cursor sobre la barra */
+}

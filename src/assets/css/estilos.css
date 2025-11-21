@@ -1,0 +1,326 @@
+body {
+    scroll-behavior: smooth;
+    background: #f0f2f5;
+    background: linear-gradient(90deg, rgb(62, 150, 81) 0%, rgba(103, 174, 110, 1) 50%, rgb(158, 212, 133) 100%);
+    animation: gradientAnimation 5s infinite;
+    background-size: 200% 200%;
+}
+
+header {
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+    animation: gradientAnimation 5s infinite;
+    background-size: 200% 200%;
+}
+
+.section {
+    max-width: 1500px;
+    margin: 2% auto;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.589);
+    /* Sombra con transparencia */
+    border-radius: 10px;
+    padding: 4rem 1rem;
+    /*Animación*/
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Definir la animación */
+@keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Clase para aplicar la animación */
+  .animate {
+    animation: fadeIn 1s ease-in-out;
+    opacity: 1;
+  }
+  
+
+@media (max-width: 1550px) {
+    .section {
+        margin: 2%;
+        background-color: white;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.589);
+        /* Sombra con transparencia */
+        border-radius: 10px;
+        padding: 4rem 1rem;
+    }
+}
+
+.box {
+    border-left: 2px dashed black;
+    border-right: 2px dashed black;
+}
+
+.card {
+    background-color: white;
+    box-shadow: 0 4px 8px #328E6E;
+    /* Sombra con transparencia */
+    border-radius: 10px;
+    /* Opcional, para darle más suavidad */
+    /* Bordes redondeados */
+    transition: transform 0.3s, box-shadow 0.3s;
+    /* Transición suave */
+}
+
+.card:hover {
+    transform: scale(1.05);
+    /* Aumenta ligeramente el tamaño al pasar el cursor */
+    box-shadow: 0 4px 8px #328E6E;
+    /* Sombra con transparencia */
+    background-color: #f8f9fa;
+    /* Cambia el fondo a un color claro */
+}
+
+.serif {
+    font-family: serif;
+}
+
+.youtube-button {
+    position: fixed;
+    bottom: 90px; /* Un poco más arriba que el botón de WhatsApp */
+    right: 15px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+}
+
+.youtube-button svg{
+    width: 70px;
+    height: 70px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+}
+
+.whatsapp-button svg{
+    width: 60px;
+    height: 60px;
+    border-radius: 40%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease-in-out;
+}
+
+.whatsapp-button svg:hover, .youtube-button svg:hover {
+    transform: scale(1.1);
+    /* Escala al pasar el cursor */
+}
+
+.contact-label {
+    /* Color de fondo */
+    color: #fff;
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-right: 10px;
+    /* Espaciado entre la etiqueta y el icono */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: opacity 0.5s ease-in-out;
+    white-space: nowrap;
+    /* Asegura que el texto no se divida en varias líneas */
+}
+
+.greenColor {
+    background-color: #25d366;
+}
+
+.redColor {
+    background-color: #ff0000;
+}
+
+.bold-numbers {
+    counter-reset: list-counter;
+    /* Resetea el contador para personalización */
+    padding-left: 3%;
+}
+
+.bold-numbers>li {
+    list-style: none;
+    /* Elimina los números predeterminados del navegador */
+    position: relative;
+    /* Permite personalizar los números */
+    padding-left: 30px;
+    /* Espacio para los números personalizados */
+}
+
+.bold-numbers>li::before {
+    content: counter(list-counter) ". ";
+    /* Muestra los números manualmente */
+    counter-increment: list-counter;
+    /* Incrementa el contador */
+    font-weight: bold;
+    /* Aplica negrita a los números */
+    position: absolute;
+    left: 0;
+    /* Posición del número */
+    top: 0;
+}
+
+
+/* Tablero de rifa */
+
+
+/* Estilo para el contenedor del tablero */
+
+#tablero {
+    margin: 0 auto;
+    width: 100%;
+    /* El tablero ocupará el 90% del ancho de la pantalla */
+    /*max-width: 800px;*/
+    /* Máximo ancho en pantallas grandes */
+    height: 90vw;
+    /* Alto proporcional al ancho del viewport */
+    max-height: 600px;
+    /* Máximo alto en pantallas grandes */
+    overflow: auto;
+    /* Permite el scroll */
+    padding: 2%;
+}
+
+
+/* Personalización de la barra de desplazamiento */
+
+
+/* Media query para pantallas de 767px o menos */
+
+@media (max-width: 767px) {
+    .box {
+        border-left: none;
+        /* Quita el borde izquierdo */
+        border-right: none;
+        /* Quita el borde derecho */
+        border-top: 2px dashed black;
+        /* Agrega el borde superior */
+        border-bottom: 2px dashed black;
+        /* Agrega el borde inferior */
+    }
+}
+
+
+/* Animación del gradiente*/
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+#titulo-principal {
+    font-size: 3em;
+}
+
+#titulo-secundario {
+    font-size: x-large; 
+    font-family: Poppins; 
+    font-style: oblique;
+}
+
+
+
+
+#boton-titulo {
+    font: inherit;
+    background-color: #d90429; /* Rojo vibrante */
+    color: white;
+    border: none;
+    border-radius: 0.5em;
+    font-size: 1.35rem;
+    padding: 0.375em 1em;
+    font-weight: 600;
+    text-shadow: 0 0.0625em 2px rgba(255, 255, 255, 0.5); /* Sombra suave */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra ligera para profundidad */
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+#boton-titulo:hover {
+    background-color: #e63946; /* Rojo más brillante al pasar el cursor */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+#boton-titulo:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+
+#sec_tablero {
+    text-align: center;
+    font-size: large;
+}
+
+/*todo referente al video/directo*/
+.video-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.chat-container {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 500px;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.chat-box {
+    height: 250px;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+#chat-form {
+    display: flex;
+    gap: 10px;
+}
+
+#chat-message {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+#chat-form button {
+    padding: 8px 16px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#chat-form button:hover {
+    background-color: #2980b9;
+}

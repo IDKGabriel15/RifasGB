@@ -1,0 +1,54 @@
+/* Contenedor del tablero */
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+    gap: 12px;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Estilo base de casillas */
+  .casilla {
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+    text-align: center;
+    padding: 18px 0;
+    font-size: 18px;
+    font-weight: 500;
+    transition: transform 0.2s;
+  }
+  
+  /* Casilla vendida */
+  .casilla.vendido {
+    background-color: #a4e6a2;
+  }
+  
+  /* Botones 'Vendido' y 'Disponible' */
+  .estado-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 10px 0;
+  }
+  
+  .estado-buttons .estado {
+    background-color: white;
+    border: 2px solid #ccc;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+    min-width: 100px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  .estado-buttons .estado.active {
+    background-color: #a4e6a2;
+    border-color: #7dcf7b;
+    color: #333;
+  }
+  
